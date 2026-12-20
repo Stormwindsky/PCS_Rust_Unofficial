@@ -1,0 +1,11 @@
+[package]
+name = "pinball-construction-rust-edition-unofficial"
+version = "0.1.0"
+edition = "2021"
+[dependencies]
+minifb = { version = "0.27", default-features = false, features = ["x11"] }
+cpal = "0.15"
+[profile.release]
+opt-level = 3
+lto = true
+strip = true
